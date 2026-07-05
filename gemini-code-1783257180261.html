@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتب الفارس للتصميم والاستشارات الهندسية</title>
+    <!-- تضمين مكتبة Tailwind CSS وتجهيز خط Cairo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- القائمة العلوية (Navbar) -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl font-extrabold text-slate-900 tracking-tight">مكتب <span class="text-blue-600">الفارس</span></span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 font-medium text-gray-600">
+                <a href="#home" class="hover:text-blue-600 transition-colors">الرئيسية</a>
+                <a href="#about" class="hover:text-blue-600 transition-colors">من نحن</a>
+                <a href="#portfolio" class="hover:text-blue-600 transition-colors">أعمالنا</a>
+                <a href="#contact" class="hover:text-blue-600 transition-colors">للتواصل</a>
+            </nav>
+            <div class="md:hidden">
+                <!-- زر القائمة للهواتف (يمكن تفعيله بـ JS إذا رغبت) -->
+                <button class="text-gray-600 focus:outline-none text-2xl">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- الرئيسية (Hero Section) -->
+    <section id="home" class="min-h-[calc(100vh-80px)] flex items-center bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 text-white relative overflow-hidden py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-right">
+                <span class="text-blue-400 font-semibold tracking-wider bg-blue-500/10 px-4 py-1.5 rounded-full inline-block">مرحباً بك في موقعنا</span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+                    مكتب الفارس للتصميم <br class="hidden sm:inline"> والاستشارات الهندسية
+                </h1>
+                <p class="text-lg text-slate-300 max-w-2xl font-light leading-relaxed">
+                    نقدم خدمات هندسية متكاملة تشمل المخططات المعمارية الفاخرة، الدراسات الإنشائية الدقيقة، والتصاميم الخارجية والداخلية التي تجمع بين الإبداع والواقعية وتلبي طموحات عملائنا.
+                </p>
+                <div class="pt-4">
+                    <a href="https://www.facebook.com/share/17sXomRyPg/" target="_blank" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-xl shadow-lg shadow-blue-600/30 transition-all transform hover:-translate-y-0.5 gap-2">
+                        <span>زيارة قناتنا على فيسبوك</span>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="relative group w-72 h-72 sm:w-85 sm:h-85 rounded-2xl overflow-hidden shadow-2xl border-4 border-white/10">
+                    <!-- استبدل placeholder.jpg بمسار صورتك الشخصية -->
+                    <img src="placeholder.jpg" alt="المهندس المسؤول" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <p class="text-sm font-medium text-slate-200">المهندس المسؤول عن المكتب</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- من نحن (About Us) -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">من نحن</h2>
+                <div class="h-1.5 w-20 bg-blue-600 mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-500 text-lg">رؤيتنا وقيمنا الراسخة التي تحرك شغفنا الهندسي يومياً</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:shadow-xl hover:bg-white transition-all duration-300">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center font-bold text-xl mb-6">🎯</div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">الدقة والالتزام</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">نلتزم بأعلى معايير الدقة الهندسية في المخططات والدراسات لضمان سلامة التنفيذ وتطابقه مع الواقع والميزانيات المحددة للعمل.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:shadow-xl hover:bg-white transition-all duration-300">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center font-bold text-xl mb-6">💡</div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">الابتكار المعماري</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">نسعى دائماً لابتكار حلول معمارية وإنشائية فريدة، تعتمد على استغلال المساحات بالشكل الأمثل وإضفاء لمسات جمالية عصرية.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:shadow-xl hover:bg-white transition-all duration-300">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center font-bold text-xl mb-6">🛠️</div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">استشارات متكاملة</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">نرافق عملاءنا خطوة بخطوة عبر تقديم استشارات هندسية شاملة تغطي كافة تخصصات ومراحل البناء والتطوير العقاري.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- أعمالنا (Portfolio) -->
+    <section id="portfolio" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">أعمالنا</h2>
+                <div class="h-1.5 w-20 bg-blue-600 mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-500 text-lg">نماذج من المشاريع الهندسية الحقيقية التي قام المكتب بتصميمها وإعدادها</p>
+            </div>
+
+            <!-- معرض الصور الشبكي (Grid) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- مشروع 1 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+                    <div class="aspect-video overflow-hidden bg-slate-200">
+                        <img src="1000267159.jpg" alt="مخطط معماري وتوزيع فراغات ثلاثي الأبعاد" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-blue-600 tracking-wider uppercase">تصميم داخلي وفراغي</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">مخطط معماري وتوزيع فراغات ثلاثي الأبعاد</h3>
+                        <p class="text-gray-500 text-sm mt-2">دراسة دقيقة لتوزيع الأثاث والفراغات الداخلية لضمان أعلى مستويات الراحة الانسيابية.</p>
+                    </div>
+                </div>
+
+                <!-- مشروع 2 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+                    <div class="aspect-video overflow-hidden bg-slate-200">
+                        <img src="1000267173.jpg" alt="مخطط هندسي تنفيذي ودراسة إنشائية" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-blue-600 tracking-wider uppercase">دراسات إنشائية وتنفيذية</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">مخطط هندسي تنفيذي ودراسة إنشائية</h3>
+                        <p class="text-gray-500 text-sm mt-2">الرسومات التنفيذية التفصيلية والمحاور الإنشائية المعتمدة على أعلى معايير الأمان والسلامة.</p>
+                    </div>
+                </div>
+
+                <!-- مشروع 3 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+                    <div class="aspect-video overflow-hidden bg-slate-200">
+                        <img src="1000267143.jpg" alt="تصميم خارجي لفيلا مودرن مع لاندسكيب" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-blue-600 tracking-wider uppercase">تصميم معماري خارجي</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">تصميم خارجي لفيلا مودرن مع لاندسكيب</h3>
+                        <p class="text-gray-500 text-sm mt-2">كتل معمارية معاصرة مدمجة مع مساحات خضراء لتوفير نمط حياة راقٍ وحديث.</p>
+                    </div>
+                </div>
+
+                <!-- مشروع 4 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+                    <div class="aspect-video overflow-hidden bg-slate-200">
+                        <img src="1000267146.jpg" alt="تصميم خارجي لفيلا كلاسيكية فاخرة" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-blue-600 tracking-wider uppercase">تصميم معماري كلاسيكي</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">تصميم خارجي لفيلا كلاسيكية فاخرة بالحجر والأعمدة</h3>
+                        <p class="text-gray-500 text-sm mt-2">فخامة التصميم الكلاسيكي بالاعتماد على الأعمدة والزخارف الحجرية المتناسقة والمدروسة بدقة.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- للتواصل (Contact Us) -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">للتواصل معنا</h2>
+                <div class="h-1.5 w-20 bg-blue-600 mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-500 text-lg">يسعدنا استقبال استفساراتكم أو زيارتكم في مقر مكتبنا</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- استمارة التواصل -->
+                <div class="lg:col-span-7 bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-sm">
+                    <form action="#" method="POST" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-semibold text-slate-700 mb-2">الاسم الكامل</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 outline-none transition-all text-sm">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-slate-700 mb-2">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 outline-none transition-all text-sm">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-semibold text-slate-700 mb-2">رسالتك أو تفاصيل مشروعك</label>
+                            <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 outline-none transition-all text-sm resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow-lg shadow-blue-600/20 transition-colors">إرسال الرسالة</button>
+                    </form>
+                </div>
+
+                <!-- معلومات الاتصال -->
+                <div class="lg:col-span-5 space-y-8 flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-bold text-slate-900 mb-4">بيانات المكتب الرسمية</h3>
+                        
+                        <!-- العنوان -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center flex-shrink-0">📍</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">العنوان الرسمي</h4>
+                                <p class="text-gray-600 text-sm mt-1">سوريا - درعا</p>
+                            </div>
+                        </div>
+
+                        <!-- الهواتف -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center flex-shrink-0">📞</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">أرقام الهاتف والواتساب</h4>
+                                <p class="text-gray-600 text-sm mt-1 dir-ltr text-right">0954364116</p>
+                                <p class="text-gray-600 text-sm mt-0.5 dir-ltr text-right">0998512740</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- خريطة توضيحية أو مساحة جمالية أسفل التواصل -->
+                    <div class="p-6 bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl shadow-inner relative overflow-hidden">
+                        <div class="relative z-10">
+                            <h4 class="font-bold text-base mb-1">ساعات العمل الرسمية</h4>
+                            <p class="text-xs text-slate-300">من السبت إلى الخميس: 9:00 صباحاً - 5:00 مساءً</p>
+                        </div>
+                        <div class="absolute -right-10 -bottom-10 text-9xl opacity-5 pointer-events-none">📐</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل (Footer) -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+            <p class="text-sm font-medium">&copy; 2026 مكتب الفارس للتصميم والاستشارات الهندسية. جميع الحقوق محفوظة.</p>
+            <p class="text-xs text-slate-600">تم التصميم بكل دقة ليعكس الهوية الهندسية الفاخرة.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
